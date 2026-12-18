@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chalkbid: a Joist alternative you pay for once (estimate &amp; invoice app)</title>
+<meta name="description" content="Chalkbid is an Android estimate and invoice app for contractors. $24.99 once, no subscription, no account, works offline. See what Joist, Invoice2go, Jobber and Housecall Pro cost in a year.">
+<link rel="canonical" href="https://marginsentinel.github.io/chalkbid/">
+<meta property="og:title" content="Pay for your estimate app once: Chalkbid">
+<meta property="og:description" content="Estimates and invoices for contractors. $24.99 once. No subscription, no account, works offline.">
+<meta property="og:url" content="https://marginsentinel.github.io/chalkbid/">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/archivo@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/big-shoulders-stencil@5/index.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Chalkbid: Estimate & Invoice","operatingSystem":"Android","applicationCategory":"BusinessApplication","url":"https://play.google.com/store/apps/details?id=com.vicsignal.chalkbid","offers":{"@type":"Offer","price":"24.99","priceCurrency":"USD","description":"One-time Pro unlock. Free version: 3 new documents a month."},"publisher":{"@type":"Organization","name":"VicSignal LLC"}}
+</script>
+<style>
+  :root {
+    --board:#2e2620; --board-2:#221c17; --paper:#f8f4ea; --canary:#f6eaa6; --pink:#f4d4d5;
+    --ink:#272019; --dim:#6c6257; --pen:#283898; --red:#c3232e; --green:#1f7646; --rule:#d9cfbd;
+    --stencil:"Big Shoulders Stencil Variable","Big Shoulders Stencil",Impact,"Arial Narrow",sans-serif;
+    --body:"Archivo Variable",Archivo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--board); color:var(--ink); font:17px/1.6 var(--body); }
+  a { color:var(--pen); }
+  a:focus-visible, button:focus-visible { outline:3px solid #8fa4ff; outline-offset:3px; }
+  .wrap { max-width:1060px; margin:0 auto; padding:0 22px; }
+  .grain { background-color:var(--board);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+  /* top */
+  .top { color:#f1e7d6; padding:34px 0 64px; }
+  .brand { display:flex; align-items:center; gap:12px; font:700 26px/1 var(--stencil); letter-spacing:.02em; color:#f1e7d6; text-decoration:none; }
+  .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:center; margin-top:44px; }
+  h1 { font:800 clamp(46px,7vw,84px)/.95 var(--stencil); margin:0; letter-spacing:.005em; }
+  .lede { font-size:20px; line-height:1.5; color:#e4d8c3; max-width:34em; margin:22px 0 0; }
+  .facts { display:flex; flex-wrap:wrap; gap:10px 22px; margin:22px 0 0; padding:0; list-style:none; color:#bcae98; font-size:16px; }
+  .facts li::before { content:"✓ "; color:#8fd1a8; }
+  .cta { display:inline-flex; align-items:center; gap:10px; margin-top:30px; background:var(--pen); color:#fff; text-decoration:none;
+    font:700 22px/1 var(--stencil); letter-spacing:.04em; padding:17px 24px; border-radius:4px; box-shadow:0 3px 0 #1a256b; }
+  .cta:hover { background:#3247b6; }
+  .cta small { font:500 14px/1 var(--body); letter-spacing:0; opacity:.85; }
+  .phones { position:relative; height:520px; }
+  .phones img { position:absolute; width:236px; height:auto; border-radius:14px; box-shadow:0 18px 40px rgba(0,0,0,.45); background:#1b1612; }
+  .phones .a { left:0; top:28px; transform:rotate(-4deg); }
+  .phones .b { left:170px; top:0; transform:rotate(3deg); }
+
+  /* sheet */
+  main { background:var(--board-2); padding:56px 0 80px; }
+  .sheet { position:relative; background:var(--paper); border-radius:3px; padding:44px 46px 40px; margin-top:8px;
+    box-shadow:6px 6px 0 -1px var(--canary), 12px 12px 0 -2px var(--pink), 0 18px 40px rgba(0,0,0,.35); }
+  .sheet::before { content:""; position:absolute; left:0; right:0; top:-9px; height:10px;
+    background:radial-gradient(circle at 6px 0, transparent 5px, var(--paper) 5.5px) 0 0/16px 10px repeat-x; }
+  .form-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:6px 20px;
+    border-bottom:4px double var(--ink); padding-bottom:12px; margin-bottom:22px; }
+  h2 { font:800 clamp(30px,4.2vw,44px)/1 var(--stencil); margin:0; }
+  .no { font:700 22px/1 var(--stencil); color:var(--red); letter-spacing:.04em; }
+  .intro { max-width:44em; margin:0 0 22px; }
+  table { width:100%; border-collapse:collapse; font-size:16px; }
+  th { text-align:left; font:700 13px/1.2 var(--body); text-transform:none; color:var(--dim); padding:0 12px 10px 0; border-bottom:1px solid var(--rule); }
+  td { padding:15px 12px 15px 0; border-bottom:1px solid var(--rule); vertical-align:top; }
+  td.app { font-weight:700; white-space:nowrap; }
+  td.year { font:700 24px/1 var(--stencil); color:var(--red); white-space:nowrap; text-align:right; padding-right:0; }
+  th.year { text-align:right; padding-right:0; }
+  tr.us td { background:rgba(40,56,152,.06); }
+  tr.us td.year { color:var(--pen); }
+  .stamp { display:inline-block; margin-left:8px; font:800 13px/1 var(--stencil); letter-spacing:.08em; color:var(--green);
+    border:2px solid var(--green); border-radius:3px; padding:4px 6px 3px; transform:rotate(-4deg); opacity:.88; vertical-align:2px; }
+  .checked { font-size:14px; color:var(--dim); margin:16px 0 0; }
+  .pencil { margin:30px 0 0; padding:18px 20px; border:1.5px dashed #8c8478; border-radius:4px; color:#3f3830; max-width:46em; }
+  .pencil strong { font-family:var(--stencil); font-size:20px; letter-spacing:.03em; display:block; margin-bottom:4px; }
+
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:28px; }
+  .card { background:var(--paper); border-radius:3px; padding:28px 30px; box-shadow:0 10px 26px rgba(0,0,0,.3); }
+  .card.canary { background:var(--canary); }
+  h3 { font:800 28px/1.05 var(--stencil); margin:0 0 12px; }
+  .card ul { margin:0; padding-left:20px; }
+  .card li + li { margin-top:6px; }
+  dl { margin:0; }
+  dt { font-weight:700; margin-top:14px; }
+  dt:first-child { margin-top:0; }
+  dd { margin:2px 0 0; color:#3f3830; }
+
+  .sources { color:#bcae98; font-size:14px; margin-top:40px; }
+  .sources h3 { color:#f1e7d6; font-size:22px; }
+  .sources a { color:#c9d3ff; }
+  .sources ol { padding-left:20px; }
+  footer { color:#9c8f7b; font-size:14px; padding:28px 0 44px; background:var(--board-2); border-top:1px solid #3a3029; }
+  footer a { color:#c9d3ff; }
+
+  @media (max-width:860px) {
+    .hero { grid-template-columns:1fr; }
+    .phones { height:440px; max-width:420px; }
+    .phones img { width:200px; }
+    .phones .b { left:150px; }
+    .two { grid-template-columns:1fr; }
+    .sheet { padding:32px 22px 28px; }
+  }
+  @media (max-width:640px) {
+    .phones { height:350px; }
+    .phones img { width:160px; }
+    .phones .b { left:122px; }
+    .cta small { display:none; }
+    table, thead, tbody, tr, th, td { display:block; }
+    thead { display:none; }
+    tr { border-bottom:1px solid var(--rule); padding:12px 0; }
+    td { border:0; padding:2px 0; }
+    td.year { text-align:left; margin-top:6px; }
+    td[data-l]::before { content:attr(data-l) ": "; color:var(--dim); font-size:14px; }
+  }
+  @media (prefers-reduced-motion:reduce) { * { transition:none !important; animation:none !important; } }
+</style>
+</head>
+<body>
+<header class="top grain">
+  <div class="wrap">
+    <a class="brand" href="https://marginsentinel.github.io/chalkbid/">
+      <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><path d="M3.5 39.6h41" stroke="#7896fa" stroke-width="1.6" stroke-linecap="round"/><rect x="14" y="6" width="23" height="30" rx="1.6" fill="#f4d4d5" transform="rotate(11 25.5 37)"/><rect x="13" y="6" width="23" height="30" rx="1.6" fill="#f6eaa6" transform="rotate(3 24.5 37)"/><g transform="rotate(-6 23.5 37)"><rect x="12" y="6" width="23" height="30" rx="1.6" fill="#f8f4ea"/><rect x="25.5" y="9.5" width="6.5" height="2.4" rx=".6" fill="#c3232e"/><path d="M15.5 17h16M15.5 22h16M15.5 27h10" stroke="#283898" stroke-width="1.7" stroke-linecap="round"/></g></svg>
+      Chalkbid
+    </a>
+    <div class="hero">
+      <div>
+        <h1>Pay for your estimate app once.</h1>
+        <p class="lede">Chalkbid is an estimate and invoice app for contractors on Android. Give the client good, better and best options, get it signed on your phone, turn it into an invoice and send a clean PDF. It costs $24.99, one time.</p>
+        <ul class="facts">
+          <li>No subscription</li><li>No account</li><li>Works offline</li><li>Your records stay on your phone</li>
+        </ul>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.vicsignal.chalkbid">Get Chalkbid on Google Play <small>Free to try</small></a>
+      </div>
+      <div class="phones" aria-label="Chalkbid screenshots">
+        <img class="a" src="https://play-lh.googleusercontent.com/pcsb/AEecphZJnzBwTXCUQ1JZGpEvSsztbwkxXYtjuhIVPLDp3WuzaJY5Sdjcqy3jDmGis0mD65a0e_Zv5wWvWg0DJoLTeHYNa5kwvA=w540" width="540" height="960" alt="Chalkbid home screen: what clients owe you, and buttons for a new estimate or invoice" loading="eager">
+        <img class="b" src="https://play-lh.googleusercontent.com/pcsb/AEecphbxXBEofPkcKBc20kw45nsxQ48FbKBRnao9xZloCwW-spRSzQ2KPSwxrdA4EECHawW7nGftyFub-r44BxguOA7Gv4sXxTg=w540" width="540" height="960" alt="An estimate in Chalkbid, stamped approved and dated after the client signed" loading="eager">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="grain">
+  <div class="wrap">
+    <section class="sheet" aria-labelledby="cost">
+      <div class="form-head"><h2 id="cost">A year of estimates, priced out</h2><span class="no">No. 2026-12</span></div>
+      <p class="intro">Most estimate apps charge every month, and the cheap plans cap how many documents you can send. Here is the cheapest plan with unlimited estimates and invoices on each, and what it adds up to over a year.</p>
+      <table>
+        <thead><tr><th>App</th><th>Cheapest plan</th><th>Unlimited estimates and invoices</th><th class="year">First year</th></tr></thead>
+        <tbody>
+          <tr class="us"><td class="app">Chalkbid<span class="stamp">PAID ONCE</span></td><td data-l="Cheapest plan">Free: 3 new documents a month</td><td data-l="Unlimited">Pro, $24.99 one time</td><td class="year">$24.99</td></tr>
+          <tr><td class="app">Joist</td><td data-l="Cheapest plan">Basics, $10 a month: 5 documents a month <sup><a href="#s1">1</a></sup></td><td data-l="Unlimited">Pro, $17 a month, or about $14.17 a month paid yearly <sup><a href="#s2">2</a></sup></td><td class="year">about $170</td></tr>
+          <tr><td class="app">Invoice2go</td><td data-l="Cheapest plan">Starter, about $7.99 a month, a few invoices a month <sup><a href="#s3">3</a></sup></td><td data-l="Unlimited">Only on the top plan, about $37.50 a month <sup><a href="#s3">3</a>, <a href="#s4">4</a></sup></td><td class="year">about $450</td></tr>
+          <tr><td class="app">Jobber</td><td data-l="Cheapest plan">Core, $49 a month, or $39 a month paid yearly, 1 user <sup><a href="#s5">5</a></sup></td><td data-l="Unlimited">Included on Core <sup><a href="#s6">6</a></sup></td><td class="year">$468</td></tr>
+          <tr><td class="app">Housecall Pro</td><td data-l="Cheapest plan">Basic, $79 a month, or $59 a month paid yearly, 1 user <sup><a href="#s7">7</a></sup></td><td data-l="Unlimited">No document limit listed on Basic</td><td class="year">$708</td></tr>
+        </tbody>
+      </table>
+      <p class="checked">Prices checked December 18, 2026, from the public pages listed at the bottom. Prices change, so check before you buy. First year uses yearly billing where it is offered.</p>
+      <div class="pencil"><strong>Fair is fair</strong>Jobber and Housecall Pro do much more than estimates: scheduling, crews, card payments, customer portals. If you run a team, they can be worth the money. If you price jobs yourself and want the paperwork done right, you may not need to pay every month.</div>
+    </section>
+
+    <div class="two">
+      <section class="card canary" aria-labelledby="what">
+        <h3 id="what">What Chalkbid does</h3>
+        <ul>
+          <li>Up to three options on one estimate (good, better, best, or your own names)</li>
+          <li>The client picks one and signs with a finger on your phone</li>
+          <li>Approved estimate becomes an invoice in one tap</li>
+          <li>Deposits, payments and the balance due, always in view</li>
+          <li>Change orders, signed before the extra work starts</li>
+          <li>PDF with your logo, license number and how to pay you</li>
+          <li>Your own cost on each line, so you see your profit. Only you see it</li>
+          <li>Backup file and spreadsheet export any time</li>
+        </ul>
+      </section>
+      <section class="card" aria-labelledby="faq">
+        <h3 id="faq">Straight answers</h3>
+        <dl>
+          <dt>Is it really one payment?</dt><dd>Yes. $24.99 through Google Play unlocks unlimited documents for good. No monthly fee.</dd>
+          <dt>Do I need an account?</dt><dd>No. Open it and start. Nothing is uploaded to us; we have no server that could hold it.</dd>
+          <dt>What if I never pay?</dt><dd>You get 3 new documents a month with every feature, and your records are never locked.</dd>
+          <dt>Does it take card payments?</dt><dd>No. You tell clients how to pay you (cash, check, Zelle, your own link) and it prints on the invoice.</dd>
+          <dt>iPhone?</dt><dd>Android only for now.</dd>
+        </dl>
+      </section>
+    </div>
+
+    <section class="sources" aria-labelledby="src">
+      <h3 id="src">Where these prices come from</h3>
+      <ol>
+        <li id="s1">Joist's own article, "Best Estimating Apps for Small Contractors in 2026": Basics $10, Pro $17, Elite $32 a month. <a href="https://www.joist.com/workshop/compare/best-estimating-apps-for-small-contractors-2026/">joist.com</a></li>
+        <li id="s2">OneCrew's Joist pricing breakdown (document limits, yearly prices, price history). <a href="https://www.getonecrew.com/post/joist-pricing">getonecrew.com</a></li>
+        <li id="s3">PricingSaaS, Invoice2go plans: Starter $7.99, Premium $37.50 a month. <a href="https://pricingsaas.com/companies/invoice2go">pricingsaas.com</a></li>
+        <li id="s4">Merchant Maverick: unlimited invoicing needs Invoice2go's most expensive plan. <a href="https://www.merchantmaverick.com/reviews/invoice2go-review">merchantmaverick.com</a></li>
+        <li id="s5">Jobber pricing page: Core $49 month to month, $39 paid yearly. <a href="https://www.getjobber.com/en-au/pricing/">getjobber.com</a></li>
+        <li id="s6">Jobber help: the Core plan has unlimited quotes and invoices. <a href="https://help.getjobber.com/hc/en-us/articles/360048155913">help.getjobber.com</a></li>
+        <li id="s7">Housecall Pro: Basic $79 a month, $59 paid yearly. <a href="https://www.housecallpro.com/llm-info/">housecallpro.com</a></li>
+      </ol>
+      <p>Joist, Invoice2go, Jobber and Housecall Pro are trademarks of their owners. VicSignal LLC is not connected to them.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">Chalkbid is made by VicSignal LLC, Kissimmee, Florida. <a href="https://marginsentinel.github.io/chalkbid/privacy">Privacy policy</a> &middot; <a href="mailto:marginsentinel@gmail.com">marginsentinel@gmail.com</a></div>
+</footer>
+</body>
+</html>
